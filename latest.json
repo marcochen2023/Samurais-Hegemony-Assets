@@ -1,0 +1,44 @@
+{
+ "v": "0.752.0",
+ "date": "2026-12",
+ "file": "Sengoku_Hegemony_0.752.0_x64-setup.exe",
+ "size": 125646834,
+ "notes": {
+  "zh": [
+   "安裝檔大幅縮小,圖片改為首次下載",
+   "安裝檔不再包含遊戲圖片,體積大幅縮小;第一次開啟遊戲時會自動下載圖片",
+   "下載可以暫停,中斷後會從斷點繼續;一個下載來源連不上時會自動改用另一個",
+   "每次開啟遊戲會快速檢查圖片是否齊全,之後改版只需下載有變動的圖片",
+   "設定的「資料」分頁新增「檢查並修復圖片」",
+   "如果官網日後失效而無法驗證金鑰,遊戲重試三次後會自動放行,已購買的玩家仍可繼續遊玩(玩家自己斷網時除外)",
+   "新增檢查更新:有新版本時會顯示更新內容,並引導下載與安裝;設定的「資料」分頁也可以手動檢查"
+  ],
+  "en": [
+   "Installer Greatly Reduced, Images Downloaded on First Launch",
+   "The installer no longer includes game images, greatly reducing its size; images will be downloaded automatically the first time you launch the game",
+   "Downloads can be paused and will resume from the breakpoint after interruption; if one download source cannot be reached, another is used automatically",
+   "Each time the game starts, images are quickly checked for completeness; after updates, only changed images need to be downloaded",
+   "Added \"Check and Repair Images\" to the Data tab of Settings",
+   "If the official website becomes unavailable and the key cannot be verified, the game will automatically allow entry after three retries. Players who have purchased the game can still continue playing (except when the player's own connection is offline).",
+   "Added update check: when a new version is available, the update notes are shown and you are guided through downloading and installing it. You can also check manually from the \"Data\" tab in Settings."
+  ],
+  "ja": [
+   "インストーラーのサイズを大幅に縮小しました。画像は初回ダウンロード方式になります",
+   "インストーラーにはゲーム画像が含まれなくなり、サイズが大幅に小さくなりました。初めてゲームを起動すると、画像が自動的にダウンロードされます",
+   "ダウンロードは一時停止でき、中断しても途中から再開されます。ひとつの取得元に接続できない場合は、別の取得元に自動で切り替わります",
+   "ゲームを起動するたびに画像が揃っているかを素早く確認します。以降のアップデートでは、変更された画像のみダウンロードします",
+   "設定の「データ」タブに「画像を確認して修復」を追加しました",
+   "今後公式サイトが利用できなくなりライセンスキーを確認できない場合、ゲームは三回再試行した後に自動的に起動を許可する。購入済みのプレイヤーは引き続きプレイできる(プレイヤー自身の通信が切れている場合を除く)。",
+   "更新確認機能を追加しました。新しいバージョンがあるときは更新内容を表示し、ダウンロードとインストールを案内します。設定の「データ」タブからも手動で確認できます。"
+  ],
+  "ko": [
+   "설치 파일 크기를 크게 줄여 이미지는 처음 다운로드하도록 변경",
+   "설치 파일에 게임 이미지가 더 이상 포함되지 않아 용량이 크게 줄었습니다. 게임을 처음 실행할 때 이미지가 자동으로 다운로드됩니다.",
+   "다운로드는 일시 정지할 수 있으며, 중단되면 중단 지점부터 이어서 받습니다. 한 다운로드 서버에 연결할 수 없으면 다른 서버로 자동 전환됩니다.",
+   "게임을 실행할 때마다 이미지가 모두 갖춰졌는지 빠르게 확인하며, 이후 업데이트에서는 변경된 이미지만 다운로드합니다.",
+   "설정의 '데이터' 탭에 '이미지 검사 및 복구' 기능이 추가되었습니다.",
+   "공식 홈페이지가 나중에 중단되어 키를 확인할 수 없는 경우, 게임은 세 번 재시도한 뒤 자동으로 진행을 허용합니다. 이미 구매한 플레이어는 계속 게임을 할 수 있습니다(플레이어 본인의 네트워크가 끊긴 경우는 제외).",
+   "업데이트 확인 기능 추가: 새 버전이 있으면 업데이트 내용을 표시하고 다운로드 및 설치를 안내합니다. 설정의 '데이터' 탭에서도 수동으로 확인할 수 있습니다."
+  ]
+ }
+}
