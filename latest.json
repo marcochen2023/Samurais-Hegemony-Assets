@@ -2,7 +2,7 @@
  "v": "0.760.0",
  "date": "2027-01",
  "file": "Sengoku_Hegemony_0.760.0_x64-setup.exe",
- "size": 132769983,
+ "size": 132767778,
  "notes": {
   "zh": [
    "與朋友連線對戰",
@@ -14,19 +14,21 @@
    "天命之人的日文語音全部重錄,語氣依每句台詞的情境與心情演出",
    "重畫織田信長與織田信長姬的走路與跑步動作,步伐更連貫",
    "開始畫面的三個戰鬥入口加上動態圖像、火星與流光",
-   "修正按鈕與面板的底紋在正式版沒有顯示的問題"
+   "修正按鈕與面板的底紋在正式版沒有顯示的問題",
+   "開始畫面三個戰鬥按鈕的說明改成浮動文字框,不再被按鈕邊界截斷"
   ],
   "en": [
    "Online Play with Friends",
-   "New \"Online Play\": one player hosts a room, friends join via LAN list or address, up to 8 players; play Frontline Musou and Solo Battles together or side by side, with chat, teams, and AI takeover on disconnect",
+   "New \"Online Play\": one player hosts a room, friends join via LAN list or address, up to 8 players; fight against each other or side by side in Vanguard Musou and Solo Battle, with chat, teams, and AI takeover on disconnect",
    "New \"Solo Battle\" on the title screen: pick both sides, up to 10 per side, including saved characters, historical and fictional figures, and anything from small fry to god-tier great yokai; choose stage, level, time limit, and difficulty",
-   "New Fog of War in Frontline Musou: only see your officers, troops, and enemies near towers; choose Normal or Full before battle",
+   "New Fog of War in Vanguard Musou: only see your officers, troops, and enemies near towers; choose Normal or Full before battle",
    "All buildings, trees, and scenery on fifteen battlefields redrawn to match each map's art style, with a unique set per map",
    "The sixty Chosen Ones' selection screen now features all-new animated full-body portraits that react to each line's mood",
    "All Japanese voice lines for the Chosen Ones re-recorded, with delivery matched to each line's context and mood",
    "Redrawn walking and running animations for Oda Nobunaga and Oda Nobunaga-hime, with smoother strides",
    "The three battle entries on the title screen now feature animated graphics, sparks, and light trails",
-   "Fixed button and panel textures not appearing in the released game"
+   "Fixed button and panel textures not appearing in the released game",
+   "Descriptions of the three battle buttons on the title screen now appear in a floating box instead of being cut off"
   ],
   "ja": [
    "友人とオンライン対戦",
@@ -38,7 +40,8 @@
    "天命の人の日本語音声をすべて録り直し、各台詞の状況と気分に応じた語気で演じた",
    "織田信長と織田信長姫の歩行と走行の動きを描き直し、歩調をより滑らかにした",
    "開始画面の三つの戦闘入口に動画、火の粉、流光を追加",
-   "製品版でボタンやパネルの質感が表示されない問題を修正"
+   "製品版でボタンやパネルの質感が表示されない問題を修正",
+   "タイトル画面の3つの戦闘ボタンの説明を吹き出し表示に変更し、途中で切れないように修正"
   ],
   "ko": [
    "친구와 온라인 대전",
@@ -50,7 +53,8 @@
    "천명지인의 일본어 음성을 전부 다시 녹음했으며 문장마다 상황과 감정에 맞춰 연기했습니다",
    "오다 노부나가와 오다 노부나가히메의 걷기와 달리기 동작을 다시 그려 발걸음이 더 자연스러워졌습니다",
    "시작 화면의 세 전투 입구에 동적 이미지, 불꽃과 유광 효과를 추가했습니다",
-   "정식 버전에서 버튼과 패널의 질감이 표시되지 않던 문제 수정"
+   "정식 버전에서 버튼과 패널의 질감이 표시되지 않던 문제 수정",
+   "시작 화면의 전투 버튼 3개의 설명을 떠 있는 상자로 바꿔 더 이상 잘리지 않도록 수정"
   ]
  }
 }
