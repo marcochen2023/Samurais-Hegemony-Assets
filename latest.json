@@ -2,7 +2,7 @@
  "v": "0.760.0",
  "date": "2027-01",
  "file": "Sengoku_Hegemony_0.760.0_x64-setup.exe",
- "size": 132819357,
+ "size": 133304718,
  "notes": {
   "zh": [
    "與朋友連線對戰",
@@ -20,7 +20,8 @@
    "開始畫面的三個戰鬥入口加上動態圖像、火星與流光",
    "修正按鈕與面板的底紋在正式版沒有顯示的問題",
    "開始畫面三個戰鬥按鈕的說明改成浮動文字框,不再被按鈕邊界截斷",
-   "修正使用英、日、韓文時,部分自創姓名會讓整個畫面停留在中文的問題"
+   "修正使用英、日、韓文時,部分自創姓名會讓整個畫面停留在中文的問題",
+   "修正英、日、韓文介面的漏翻:武將的身分欄、世界大事、武術大會、繼任與落幕等組合文字不再夾雜中文"
   ],
   "en": [
    "Online Play with Friends",
@@ -38,7 +39,8 @@
    "The three battle entries on the title screen now feature animated graphics, sparks, and light trails",
    "Fixed button and panel textures not appearing in the released game",
    "Descriptions of the three battle buttons on the title screen now appear in a floating box instead of being cut off",
-   "Fixed an issue where certain custom character names left the whole screen in Chinese when playing in English, Japanese or Korean"
+   "Fixed an issue where certain custom character names left the whole screen in Chinese when playing in English, Japanese or Korean",
+   "Fixed leftover Chinese text in the English, Japanese and Korean versions: officer posts, world events, martial arts tournaments, successions and endings"
   ],
   "ja": [
    "友人とオンライン対戦",
@@ -56,7 +58,8 @@
    "開始画面の三つの戦闘入口に動画、火の粉、流光を追加",
    "製品版でボタンやパネルの質感が表示されない問題を修正",
    "タイトル画面の3つの戦闘ボタンの説明を吹き出し表示に変更し、途中で切れないように修正",
-   "英語・日本語・韓国語でプレイ中、一部の自作キャラ名によって画面全体が中国語のままになる問題を修正"
+   "英語・日本語・韓国語でプレイ中、一部の自作キャラ名によって画面全体が中国語のままになる問題を修正",
+   "英語・日本語・韓国語で残っていた未翻訳を修正:武将の身分、天下の出来事、武術大会、家督継承、結末などの文に中国語が混ざらなくなりました"
   ],
   "ko": [
    "친구와 온라인 대전",
@@ -74,7 +77,8 @@
    "시작 화면의 세 전투 입구에 동적 이미지, 불꽃과 유광 효과를 추가했습니다",
    "정식 버전에서 버튼과 패널의 질감이 표시되지 않던 문제 수정",
    "시작 화면의 전투 버튼 3개의 설명을 떠 있는 상자로 바꿔 더 이상 잘리지 않도록 수정",
-   "영어·일본어·한국어로 플레이할 때 일부 자작 캐릭터 이름 때문에 화면 전체가 중국어로 남는 문제를 수정"
+   "영어·일본어·한국어로 플레이할 때 일부 자작 캐릭터 이름 때문에 화면 전체가 중국어로 남는 문제를 수정",
+   "영어·일본어·한국어에 남아 있던 미번역 수정: 무장의 신분, 천하의 사건, 무술 대회, 계승과 결말 등의 문장에 중국어가 섞이지 않습니다"
   ]
  }
 }
