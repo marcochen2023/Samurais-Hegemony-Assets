@@ -2,7 +2,7 @@
  "v": "0.760.0",
  "date": "2027-01",
  "file": "Sengoku_Hegemony_0.760.0_x64-setup.exe",
- "size": 133304718,
+ "size": 133809054,
  "notes": {
   "zh": [
    "與朋友連線對戰",
@@ -21,7 +21,9 @@
    "修正按鈕與面板的底紋在正式版沒有顯示的問題",
    "開始畫面三個戰鬥按鈕的說明改成浮動文字框,不再被按鈕邊界截斷",
    "修正使用英、日、韓文時,部分自創姓名會讓整個畫面停留在中文的問題",
-   "修正英、日、韓文介面的漏翻:武將的身分欄、世界大事、武術大會、繼任與落幕等組合文字不再夾雜中文"
+   "修正英、日、韓文介面的漏翻:武將的身分欄、世界大事、武術大會、繼任與落幕等組合文字不再夾雜中文",
+   "「連線對戰」會顯示本機的 IP 位址,按「複製」就能直接傳給朋友;使用虛擬區域網路軟體時也會一併列出",
+   "修正天命之人的動態立繪:諸葛亮不再多拿一把劍、尉遲恭確實握住鋼鞭、北畠顯家的太刀改為正確的樣式"
   ],
   "en": [
    "Online Play with Friends",
@@ -40,7 +42,9 @@
    "Fixed button and panel textures not appearing in the released game",
    "Descriptions of the three battle buttons on the title screen now appear in a floating box instead of being cut off",
    "Fixed an issue where certain custom character names left the whole screen in Chinese when playing in English, Japanese or Korean",
-   "Fixed leftover Chinese text in the English, Japanese and Korean versions: officer posts, world events, martial arts tournaments, successions and endings"
+   "Fixed leftover Chinese text in the English, Japanese and Korean versions: officer posts, world events, martial arts tournaments, successions and endings",
+   "Online Battle now shows your PC's IP address, with a Copy button so you can send it straight to a friend. Addresses from virtual LAN software are listed too",
+   "Corrected the animated portraits of People of Destiny: Zhuge Liang no longer carries an extra sword, Yuchi Gong properly grips his steel whip, and Kitabatake Akiie's tachi is drawn correctly"
   ],
   "ja": [
    "友人とオンライン対戦",
@@ -59,7 +63,9 @@
    "製品版でボタンやパネルの質感が表示されない問題を修正",
    "タイトル画面の3つの戦闘ボタンの説明を吹き出し表示に変更し、途中で切れないように修正",
    "英語・日本語・韓国語でプレイ中、一部の自作キャラ名によって画面全体が中国語のままになる問題を修正",
-   "英語・日本語・韓国語で残っていた未翻訳を修正:武将の身分、天下の出来事、武術大会、家督継承、結末などの文に中国語が混ざらなくなりました"
+   "英語・日本語・韓国語で残っていた未翻訳を修正:武将の身分、天下の出来事、武術大会、家督継承、結末などの文に中国語が混ざらなくなりました",
+   "「オンライン対戦」でこのPCのIPアドレスを表示するようになりました。「コピー」を押せばそのまま友人に送れます。仮想LANソフトのアドレスも一緒に表示します",
+   "天命の者の動く立ち絵を修正:諸葛亮が余分な剣を持たないようにし、尉遅恭が鋼鞭をしっかり握るようにし、北畠顕家の太刀を正しい形に直しました"
   ],
   "ko": [
    "친구와 온라인 대전",
@@ -78,7 +84,9 @@
    "정식 버전에서 버튼과 패널의 질감이 표시되지 않던 문제 수정",
    "시작 화면의 전투 버튼 3개의 설명을 떠 있는 상자로 바꿔 더 이상 잘리지 않도록 수정",
    "영어·일본어·한국어로 플레이할 때 일부 자작 캐릭터 이름 때문에 화면 전체가 중국어로 남는 문제를 수정",
-   "영어·일본어·한국어에 남아 있던 미번역 수정: 무장의 신분, 천하의 사건, 무술 대회, 계승과 결말 등의 문장에 중국어가 섞이지 않습니다"
+   "영어·일본어·한국어에 남아 있던 미번역 수정: 무장의 신분, 천하의 사건, 무술 대회, 계승과 결말 등의 문장에 중국어가 섞이지 않습니다",
+   "「온라인 대전」에서 내 PC의 IP 주소를 표시합니다. 「복사」를 누르면 바로 친구에게 보낼 수 있으며, 가상 LAN 프로그램의 주소도 함께 표시됩니다",
+   "천명의 인물 움직이는 일러스트 수정: 제갈량이 여분의 검을 들지 않고, 울지경이 강철 채찍을 제대로 쥐며, 기타바타케 아키이에의 태도가 올바른 모양으로 바뀌었습니다"
   ]
  }
 }
