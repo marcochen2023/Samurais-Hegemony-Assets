@@ -2,11 +2,15 @@
  "v": "0.760.0",
  "date": "2027-01",
  "file": "Sengoku_Hegemony_0.760.0_x64-setup.exe",
- "size": 132767778,
+ "size": 132819357,
  "notes": {
   "zh": [
    "與朋友連線對戰",
    "新增「連線對戰」:一人建立房間,朋友從區域網路清單或輸入位址加入,最多 8 人;「陣前無雙」與「個人戰」都能同場較量或並肩作戰,可聊天、分隊,有人離線時由電腦接手",
+   "所有人物的「野心」重新整理為 0–100,並真正左右電腦的行動:野心越大的當主越常出兵、敢打更險的仗、能同時開闢多條戰線,也會先與強鄰結盟再吞併弱鄰;淡泊的當主則多半守成。織田信長、松永久秀為最高的 100",
+   "野心大的浪人會主動討伐魔窟,積攢資金與名聲後攻下鬼城,改建成自己的城並自立為大名",
+   "野心大而心懷不滿的城主可能據城自立,記得以俸祿與情義留住他們",
+   "武將名鑑新增野心欄位、排序與篩選,自創角色也能設定野心",
    "開始畫面新增「個人戰」:自選敵我雙方,每方最多 10 名,存檔角色、史實與幻想人物、從小怪到神級大妖都能指定,可選場地、等級、時限與難度",
    "「陣前無雙」新增戰場迷霧:只看得見己方武將、士兵與櫓附近的敵軍;可在開戰前選擇正常或全開",
    "十五張戰場的建築、樹木與佈景依各地圖的畫風全部重畫,每張地圖各有一套",
@@ -15,11 +19,16 @@
    "重畫織田信長與織田信長姬的走路與跑步動作,步伐更連貫",
    "開始畫面的三個戰鬥入口加上動態圖像、火星與流光",
    "修正按鈕與面板的底紋在正式版沒有顯示的問題",
-   "開始畫面三個戰鬥按鈕的說明改成浮動文字框,不再被按鈕邊界截斷"
+   "開始畫面三個戰鬥按鈕的說明改成浮動文字框,不再被按鈕邊界截斷",
+   "修正使用英、日、韓文時,部分自創姓名會讓整個畫面停留在中文的問題"
   ],
   "en": [
    "Online Play with Friends",
    "New \"Online Play\": one player hosts a room, friends join via LAN list or address, up to 8 players; fight against each other or side by side in Vanguard Musou and Solo Battle, with chat, teams, and AI takeover on disconnect",
+   "All characters' Ambition is reworked to 0–100 and now truly drives AI behavior: more ambitious lords deploy troops more often, take riskier battles, open multiple fronts at once, and ally with strong neighbors before swallowing weak ones; low-ambition lords mostly play defense. Oda Nobunaga and Matsunaga Hisahide are at the maximum of 100",
+   "Ambitious ronin will actively raid demon dens, build up funds and fame, then capture oni castles, rebuild them as their own, and declare themselves daimyo",
+   "Ambitious, disgruntled castle lords may seize their castle and declare independence; keep them loyal with stipends and bonds of trust",
+   "Added an Ambition column, sorting, and filtering to the Officer Directory; custom characters can also set Ambition",
    "New \"Solo Battle\" on the title screen: pick both sides, up to 10 per side, including saved characters, historical and fictional figures, and anything from small fry to god-tier great yokai; choose stage, level, time limit, and difficulty",
    "New Fog of War in Vanguard Musou: only see your officers, troops, and enemies near towers; choose Normal or Full before battle",
    "All buildings, trees, and scenery on fifteen battlefields redrawn to match each map's art style, with a unique set per map",
@@ -28,11 +37,16 @@
    "Redrawn walking and running animations for Oda Nobunaga and Oda Nobunaga-hime, with smoother strides",
    "The three battle entries on the title screen now feature animated graphics, sparks, and light trails",
    "Fixed button and panel textures not appearing in the released game",
-   "Descriptions of the three battle buttons on the title screen now appear in a floating box instead of being cut off"
+   "Descriptions of the three battle buttons on the title screen now appear in a floating box instead of being cut off",
+   "Fixed an issue where certain custom character names left the whole screen in Chinese when playing in English, Japanese or Korean"
   ],
   "ja": [
    "友人とオンライン対戦",
    "「オンライン対戦」を追加：一人がルームを立て、友人はローカルネットワークの一覧から、またはアドレスを入力して参加でき、最大8人。「陣前無双」と「個人戦」のどちらも同じ場で競い合ったり肩を並べて戦ったりでき、チャットや分隊が可能で、誰かがオフラインになるとコンピュータが引き継ぐ",
+   "全人物の「野心」を0–100に整理し、コンピュータの行動を実際に左右するようにした。野心が大きい当主ほど出兵が多く、危険な戦も辞さず、複数の戦線を同時に開き、強い隣国とまず同盟して弱い隣国を併呑する。淡泊な当主は守りに徹することが多い。織田信長、松永久秀が最高の100",
+   "野心の大きい浪人は魔窟を自ら討伐し、資金と名声を蓄えてから鬼城を攻め落とし、自分の城に改築して大名として自立する",
+   "野心が大きく不満を抱く城主は城に拠って自立することがある。俸禄と情義で引き留めよ",
+   "武将名鑑に野心欄、並び替え、絞り込みを追加。自作キャラも野心を設定できる",
    "開始画面に「個人戦」を追加：敵味方を自由に選び、各側最大10名。セーブキャラクター、史実と幻想の人物、雑魚から神級の大妖まで指定でき、会場、レベル、制限時間、難易度を選べる",
    "「陣前無双」に戦場の霧を追加：味方武将、兵士、櫓付近の敵軍だけが見える。開戦前に通常か全開を選べる",
    "十五の戦場の建築物、樹木、背景を各地図の画風に合わせてすべて描き直し、各地図にそれぞれ専用の一式を用意した",
@@ -41,11 +55,16 @@
    "織田信長と織田信長姫の歩行と走行の動きを描き直し、歩調をより滑らかにした",
    "開始画面の三つの戦闘入口に動画、火の粉、流光を追加",
    "製品版でボタンやパネルの質感が表示されない問題を修正",
-   "タイトル画面の3つの戦闘ボタンの説明を吹き出し表示に変更し、途中で切れないように修正"
+   "タイトル画面の3つの戦闘ボタンの説明を吹き出し表示に変更し、途中で切れないように修正",
+   "英語・日本語・韓国語でプレイ中、一部の自作キャラ名によって画面全体が中国語のままになる問題を修正"
   ],
   "ko": [
    "친구와 온라인 대전",
    "「온라인 대전」 추가: 한 명이 방을 만들면 친구가 LAN 목록이나 주소 입력으로 참가하며 최대 8명. 「진전무쌍」과 「개인전」 모두 같은 판에서 겨루거나 함께 싸울 수 있고, 채팅과 팀 나누기가 가능하며 누군가 오프라인이 되면 컴퓨터가 이어받습니다",
+   "모든 인물의 「야심」을 0–100으로 재정비하고, 컴퓨터의 행동을 실제로 좌우하게 했다. 야심이 큰 성주는 더 자주 출병하고, 위험한 싸움도 감행하며, 여러 전선을 동시에 열 수 있고, 강한 이웃과 먼저 동맹한 뒤 약한 이웃을 삼킨다. 담백한 성주는 대개 수성에 힘쓴다. 오다 노부나가, 마쓰나가 히사히데가 최고치인 100",
+   "야심이 큰 낭인은 스스로 마굴을 토벌하고, 자금과 명성을 쌓은 뒤 오니성을 공략해 자신의 성으로 개축하고 다이묘로 자립한다",
+   "야심이 크고 불만을 품은 성주는 성을 근거로 자립할 수 있으니, 봉록과 정으로 붙잡아 두도록 하자",
+   "무장 명감에 야심 항목, 정렬, 필터를 추가했고, 자작 캐릭터도 야심을 설정할 수 있다",
    "시작 화면에 「개인전」 추가: 적과 아군을 직접 골라 각 측 최대 10명. 저장 캐릭터, 실존·환상 인물, 잡몹부터 신급 대요괴까지 지정할 수 있으며 장소, 레벨, 제한 시간, 난이도를 선택할 수 있습니다",
    "「진전무쌍」에 전장의 안개 추가: 아군 무장, 병사와 망루 근처의 적군만 보입니다. 개전 전에 보통 또는 전체를 선택할 수 있습니다",
    "15개 전장의 건물, 나무, 배경을 각 지도의 화풍에 맞춰 전부 다시 그렸으며 지도마다 전용 세트가 있습니다",
@@ -54,7 +73,8 @@
    "오다 노부나가와 오다 노부나가히메의 걷기와 달리기 동작을 다시 그려 발걸음이 더 자연스러워졌습니다",
    "시작 화면의 세 전투 입구에 동적 이미지, 불꽃과 유광 효과를 추가했습니다",
    "정식 버전에서 버튼과 패널의 질감이 표시되지 않던 문제 수정",
-   "시작 화면의 전투 버튼 3개의 설명을 떠 있는 상자로 바꿔 더 이상 잘리지 않도록 수정"
+   "시작 화면의 전투 버튼 3개의 설명을 떠 있는 상자로 바꿔 더 이상 잘리지 않도록 수정",
+   "영어·일본어·한국어로 플레이할 때 일부 자작 캐릭터 이름 때문에 화면 전체가 중국어로 남는 문제를 수정"
   ]
  }
 }
